@@ -16,6 +16,9 @@ Turn one line ("I am building X") into a shipped project, one feature at a time.
 
 ## Global rules (read AGENTS.md first — it applies to every phase)
 
+- **Phase completion & hard stops:** a phase is DONE only when (1) its artifacts are written, (2) its phase report is written — `docs/phase-reports/PHASE-N-done.md`, in plain English: what was done, how it was done, with a concrete example and a mermaid diagram (use the PHASE-REPORT template) — and (3) the gate is presented. Then **STOP and wait for the user**. Never roll into the next phase without the user's explicit go, even if the next step feels obvious. "autopilot" mode replaces stops with logged decisions but phase reports are still written for every phase.
+- **Question timeout (every phase):** when a gate or decision asks the user a question, wait about 5 minutes; if there is no response, proceed with the RECOMMENDED option and record it in that phase's report under `## Auto-decided (no response)`.
+- **Tech explanations live on chat:** whenever the pipeline introduces or locks a tool, framework, or service, explain ON CHAT in plain English: why it was chosen, its free alternative(s), and why it fits this user. Never create a file for this explanation.
 - **Gates:** at every ✋ gate, STOP, present the artifact, and wait for the user. One question at a time when asking for decisions.
 - **One feature at a time** in Phase 5. Never start feature N+1 before N passes its QA.
 - **Evidence only.** No "done" without output: test results, build output, screenshots.

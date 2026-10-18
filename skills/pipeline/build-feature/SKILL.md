@@ -68,3 +68,15 @@ Run the **`qa-run`** skill: it walks `qa/<feature>-qa.md` row by row — automat
    - Commits (short list)
    - Backlog notes discovered (if any)
    - Next feature in dependency order
+
+## Step 8 — Feature report & PROPER STOP
+
+1. Write `docs/feature-reports/<feature-id>-done.md` using the FEATURE-REPORT template — in plain English for the user:
+   - **What this feature does** (the user's-eye view)
+   - **How it works, step by step** (the user journey through it)
+   - **How it was built** (files, key decisions, commits)
+   - **QA guide in plain English** — the exact steps anyone can follow to verify it works, with expected results (mirrors `qa/<feature>-qa.md`)
+   - **A mermaid diagram** of the flow
+   - **Evidence** (test summary line, screenshots) and **what's next** (the next feature per TASKS.md, and anything the user could decide)
+2. If the feature introduced any new tool, library, or service: explain it ON CHAT in plain English — why it was added, its free alternative, why it's the right fit. Chat only; never a new file.
+3. **STOP.** Present the report summary on chat, show what comes next, and wait for the user's go. NEVER start the next feature without it.
