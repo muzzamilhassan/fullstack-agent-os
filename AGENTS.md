@@ -23,6 +23,10 @@ This project uses the **FullStack Agent OS** skill library (installed in `.claud
 | "run the QA / verify this feature works" | `qa-run` |
 | "are we done", "what's left", convergence / coverage check | `converge-check` (uses `spec-traceability`) |
 | "flaky tests", "visual regression", "load testing", testing strategy | `testing-advanced` |
+| UI / design / frontend / "make it look good" — any visual work | `premium-frontend` (finish with `visual-review-loop`) |
+| RTL, Arabic, bilingual layout | `rtl-arabic` |
+| accessibility / a11y / WCAG | `accessibility-engineering` |
+| implement a Figma design | `figma-to-code` |
 
 If a named skill is not installed, continue with the process described in this file and tell the user which skill was missing.
 

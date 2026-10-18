@@ -36,6 +36,8 @@ Run the **`qa-file-generator`** skill on the spec: it produces `qa/<feature>-qa.
 
 ## Step 4 — Implement test-first
 
+UI work involved? Run **`premium-frontend`** (design plan pass first) and its relevant sub-skills before writing components; verify visually with **`visual-review-loop`** before Step 6.
+
 Follow **`tdd`**, one criterion at a time:
 1. RED: write the test that proves the next criterion (name tests after the criterion).
 2. GREEN: smallest code that passes. Match `product/STANDARDS.md` patterns.

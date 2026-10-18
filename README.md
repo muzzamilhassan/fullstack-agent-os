@@ -51,7 +51,10 @@ skills/     SKILL.md folders — open-spec format only, so every agent can parse
               verification-before-completion, code-review, testing-advanced
   meta/       spec-traceability
   backend/    (phase 4: database-design, auth-product, cicd-platforms, deploy-planner, scale-playbook)
-  frontend/   (phase 3: premium-frontend pack — design tokens, typography, a11y, RTL, visual-review-loop)
+  frontend/   premium-frontend, design-tokens, layout-and-spacing, typography,
+              color-and-contrast, component-library, motion, app-states, responsive,
+              accessibility-engineering, rtl-arabic, visual-review-loop (+ Playwright
+              screenshot script), figma-to-code
 agents/     role agents (Claude format): researcher, product-manager, architect,
             implementer, qa-engineer, code-reviewer
 templates/  RESEARCH, PRD, FEATURE-SPEC (EARS), QA-FILE, DEPLOY, ADR, GLOSSARY
