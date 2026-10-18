@@ -1,0 +1,54 @@
+{
+  "name": "fullstack-agent-os",
+  "version": "0.1.0",
+  "description": "Cross-agent skill library and delivery pipeline for fullstack engineering",
+  "license": "MIT",
+  "components": {
+    "skills": {
+      "source": "skills/",
+      "destinations": [
+        { "path": ".claude/skills", "agents": ["claude-code"], "mode": "copy-merge" },
+        { "path": ".agents/skills", "agents": ["codex", "cursor", "antigravity", "gemini-cli", "copilot", "opencode", "zed", "windsurf", "cline", "amp", "qwen-code", "kimi-code", "universal"], "mode": "copy-merge" }
+      ]
+    },
+    "agents": {
+      "source": "agents/",
+      "destinations": [
+        { "path": ".claude/agents", "agents": ["claude-code", "cursor"], "mode": "copy-merge" }
+      ],
+      "note": "Cursor reads .claude/agents natively. Codex/Antigravity/Copilot/opencode variants are generated in a later phase; see docs/per-agent-notes.md."
+    },
+    "instructions": {
+      "source": "AGENTS.md",
+      "destinations": [
+        { "path": "AGENTS.md", "agents": ["universal"], "mode": "if-absent" }
+      ],
+      "note": "Read natively by Codex, Cursor, Antigravity, Copilot, opencode, Zed, Windsurf, Kimi Code, Jules; Claude Code falls back to it when no CLAUDE.md exists (v2.1.277+)."
+    },
+    "claude-pointer": {
+      "generate": true,
+      "content": "# Project instructions\n\nRead AGENTS.md — it contains the project instructions, skill routing table, and engineering non-negotiables for this project.\n",
+      "destinations": [
+        { "path": "CLAUDE.md", "agents": ["claude-code"], "mode": "if-absent" }
+      ]
+    },
+    "gemini-commands": {
+      "generate_from": "pipeline skills",
+      "format": "toml",
+      "destinations": [
+        { "path": ".gemini/commands", "agents": ["gemini-cli"], "mode": "merge" }
+      ]
+    },
+    "copilot-prompts": {
+      "generate_from": "pipeline skills",
+      "format": "prompt.md",
+      "destinations": [
+        { "path": ".github/prompts", "agents": ["copilot"], "mode": "merge" }
+      ]
+    }
+  },
+  "not_portable": {
+    "hooks": "Formats and event names differ per tool (Claude settings.json, Cursor hooks.json, Codex hooks.json, Copilot .github/hooks/, Gemini settings.json). See docs/per-agent-notes.md.",
+    "mcp": "Same mcpServers shape everywhere, different config files. See docs/per-agent-notes.md."
+  }
+}
