@@ -27,6 +27,15 @@ This project uses the **FullStack Agent OS** skill library (installed in `.claud
 | RTL, Arabic, bilingual layout | `rtl-arabic` |
 | accessibility / a11y / WCAG | `accessibility-engineering` |
 | implement a Figma design | `figma-to-code` |
+| "existing project", "take over this codebase", onboarding | `legacy-onboard` |
+| "tech debt", "dead code", "cleanup", "deduplicate" | `debt-inventory` (execute via `refactor-slice`) |
+| "refactor" (behavior-preserving change) | `refactor-slice` |
+| "capture/document this project's standards" | `standards-discover` |
+| database / schema / migrations design | `database-design` |
+| auth, login, permissions, OAuth, multi-tenant | `auth-product` |
+| CI/CD, pipeline, GitHub Actions, builds | `cicd-platforms` |
+| deploy, production, "how do we ship this" | `deploy-planner` |
+| scale, performance, slow app, traffic | `scale-playbook` |
 
 If a named skill is not installed, continue with the process described in this file and tell the user which skill was missing.
 

@@ -89,11 +89,7 @@ Run the **`converge-check`** skill: fresh full-suite run, per-feature traceabili
 
 ## Phase 7 — Deploy plan ✋
 
-Write `deploy/DEPLOY.md` from the DEPLOY template:
-1. **One-time setup**: accounts, DNS, secrets — exact click-paths and commands.
-2. **Manual deploy**: every command, numbered, copy-pasteable, from zero to running.
-3. **AI-agent automated deploy**: which commands the agent may run alone, which require explicit user approval, and the guardrails (never `--force`, never delete data, never touch DNS without approval).
-4. **Verify** post-deploy checks + **rollback** exact steps.
+Run the **`deploy-planner`** skill: it produces `deploy/DEPLOY.md` — one-time setup, manual zero-to-running steps, the agent automated-deploy policy (allow/deny list), post-deploy verification, rehearsed rollback, and the per-release checklist.
 ✋ Gate: walk the user through their first deploy (manual path) or run the automated path if they approved it.
 
 ## Phase 8 — Retrospective (auto)

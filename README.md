@@ -46,11 +46,13 @@ Then re-run the installer (it merges, never deletes your local changes). Or `npx
 skills/     SKILL.md folders — open-spec format only, so every agent can parse them
   pipeline/   new-project, build-feature, converge-check   ← the orchestrators
   lifecycle/  grill-me, to-spec, to-prd, to-tickets, research, writing-plans,
-              executing-plans, using-git-worktrees
+              executing-plans, using-git-worktrees, legacy-onboard,
+              debt-inventory, refactor-slice
   quality/    qa-file-generator, qa-run, tdd, systematic-debugging,
               verification-before-completion, code-review, testing-advanced
-  meta/       spec-traceability
-  backend/    (phase 4: database-design, auth-product, cicd-platforms, deploy-planner, scale-playbook)
+  meta/       spec-traceability, standards-discover
+  backend/    database-design, auth-product, cicd-platforms, deploy-planner,
+              scale-playbook
   frontend/   premium-frontend, design-tokens, layout-and-spacing, typography,
               color-and-contrast, component-library, motion, app-states, responsive,
               accessibility-engineering, rtl-arabic, visual-review-loop (+ Playwright
