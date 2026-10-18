@@ -32,10 +32,7 @@ One feature, fully done: specified → planned → QA'd (file first) → built t
 
 ## Step 3 — QA file FIRST (before any code)
 
-Generate `qa/<feature>-qa.md` from the spec:
-1. One row per EARS criterion: the criterion verbatim → type (automated / manual / visual) → **exact verification steps in plain English** ("open /login, type a wrong password, press Sign in") → expected result → empty evidence + status columns.
-2. Add a regression section: every `CONTINUE TO` criterion from the spec, plus one smoke walk of adjacent features touched by this one.
-3. This file is the contract for "done". Write it now — the implementation will be checked against it.
+Run the **`qa-file-generator`** skill on the spec: it produces `qa/<feature>-qa.md` — one row per EARS criterion, typed automated/manual/visual, with exact plain-English steps and boundary probes, plus the regression section. This file is the contract for "done". Write it now — the implementation will be checked against it.
 
 ## Step 4 — Implement test-first
 
@@ -56,10 +53,7 @@ Run **`code-review`** on the feature's diff:
 
 ## Step 6 — Execute the QA file with evidence
 
-1. Walk `qa/<feature>-qa.md` top to bottom. For each row: run the automated test (quote name + result) or perform the manual/visual steps (screenshot where visual; `verification-before-completion` applies — screenshots of the real running app, not imagination).
-2. Fill in Actual + Evidence + Status for every row.
-3. Any FAIL: fix, re-run that row, re-run the tests it touched. Loop until every row is PASS.
-4. Run the full test suite one final time — quote the summary line.
+Run the **`qa-run`** skill: it walks `qa/<feature>-qa.md` row by row — automated tests quoted, manual steps performed, real screenshots captured (`verification-before-completion` applies — evidence from the real running app, not imagination), every row filled with Actual + Evidence + Status. Any FAIL: fix, re-run the failed rows AND all regression rows. Loop until every row is PASS, then quote the full-suite summary line.
 
 ## Step 7 — Close out
 

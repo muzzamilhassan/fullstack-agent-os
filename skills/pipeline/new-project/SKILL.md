@@ -85,10 +85,7 @@ For each feature in dependency order, **one at a time**:
 
 ## Phase 6 — Convergence (auto, loop until clean)
 
-1. Walk every `specs/*.md` criterion against the code and `qa/*.md` evidence:
-   - criterion → test exists? → test green? → evidence recorded?
-2. Produce a coverage table in `qa/CONVERGENCE.md`. Any miss → create a task, do it, re-check.
-3. Repeat until every criterion is covered. Report the final table.
+Run the **`converge-check`** skill: fresh full-suite run, per-feature traceability (`spec-traceability`), every gap appended to `tasks/TASKS.md` and executed, table rebuilt — repeat until **Converged**. Report the final table from `qa/CONVERGENCE.md`.
 
 ## Phase 7 — Deploy plan ✋
 

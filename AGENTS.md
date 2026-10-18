@@ -19,6 +19,10 @@ This project uses the **FullStack Agent OS** skill library (installed in `.claud
 | "review this code", "check this PR/diff" | `code-review` |
 | Before claiming ANY work is done | `verification-before-completion` |
 | "worktree", "parallel work", "isolate this" | `using-git-worktrees` |
+| "generate the QA file / test plan for this feature" | `qa-file-generator` |
+| "run the QA / verify this feature works" | `qa-run` |
+| "are we done", "what's left", convergence / coverage check | `converge-check` (uses `spec-traceability`) |
+| "flaky tests", "visual regression", "load testing", testing strategy | `testing-advanced` |
 
 If a named skill is not installed, continue with the process described in this file and tell the user which skill was missing.
 

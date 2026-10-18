@@ -44,13 +44,14 @@ Then re-run the installer (it merges, never deletes your local changes). Or `npx
 
 ```
 skills/     SKILL.md folders — open-spec format only, so every agent can parse them
-  pipeline/   new-project, build-feature        ← the orchestrators
+  pipeline/   new-project, build-feature, converge-check   ← the orchestrators
   lifecycle/  grill-me, to-spec, to-prd, to-tickets, research, writing-plans,
               executing-plans, using-git-worktrees
-  quality/    tdd, systematic-debugging, verification-before-completion, code-review
-  backend/    (phases 2–4: database-design, auth-product, cicd-platforms, deploy-planner, scale-playbook)
+  quality/    qa-file-generator, qa-run, tdd, systematic-debugging,
+              verification-before-completion, code-review, testing-advanced
+  meta/       spec-traceability
+  backend/    (phase 4: database-design, auth-product, cicd-platforms, deploy-planner, scale-playbook)
   frontend/   (phase 3: premium-frontend pack — design tokens, typography, a11y, RTL, visual-review-loop)
-  meta/       (phase 2+: skill-creator, standards-discover, spec-traceability)
 agents/     role agents (Claude format): researcher, product-manager, architect,
             implementer, qa-engineer, code-reviewer
 templates/  RESEARCH, PRD, FEATURE-SPEC (EARS), QA-FILE, DEPLOY, ADR, GLOSSARY
