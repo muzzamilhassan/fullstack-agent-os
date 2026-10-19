@@ -75,7 +75,9 @@ Goal: every feature gets plain-English acceptance criteria BEFORE any code.
 
 1. Write `tasks/TASKS.md`: per feature, bite-sized tasks (2–5 minutes of agent work each) with exact file paths, dependency order, and status checkboxes.
 2. Mark which features are independent (potential parallel waves) — but default to sequential; the user opts into waves explicitly.
-3. No gate — the task file is an input to Phase 5, reviewed alongside each feature.
+3. Create `docs/FEATURES.md` (FEATURES-INDEX template): EVERY feature from the PRD listed with status (🔜/📋), plain-English one-liner, and links to its guide + manual-QA IDs — so the user can always see what exists and what's next. Start `qa/QA-REPORT.md` with the Setup + Regression sections. Both files are then updated automatically by `build-feature` (Step 7) after every feature.
+4. Scaffold tasks (M0) must follow the **`project-scaffold` skill**: standard folder structure + naming + quality toolchain (ESLint, Prettier, jscpd, husky) installed from day one — bad code, style drift, and duplicates are caught at commit/build time, with auto-fix.
+5. No gate — the task file is an input to Phase 5, reviewed alongside each feature.
 
 ## Phase 5 — Build loop ✋ per feature
 

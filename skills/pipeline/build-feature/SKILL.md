@@ -61,7 +61,10 @@ Run the **`qa-run`** skill: it walks `qa/<feature>-qa.md` row by row — automat
 
 1. Merge / close the worktree per the project's git conventions (finishing the branch: rebase or merge per STANDARDS.md; never force-push).
 2. Update `tasks/TASKS.md`: feature tasks checked off, feature marked DONE with date.
-3. Report:
+3. **Update `docs/FEATURES.md`** (the project's feature index): set this feature's status ✅ and link its feature report — so a user who just says "continue" can always see what exists and where each guide lives.
+4. **Update `qa/QA-REPORT.md`**: add this feature's MANUAL test cases (plain-English steps + expected + empty Result ☐) so a human QA tester always has a current test pack covering everything built so far. Include the feature in the regression section if it added cross-cutting behavior.
+5. Run the project's full quality gate (`verify` script where present: typecheck + lint + tests + duplicate check) — quote the summary.
+6. Report:
    - Criteria: X/X pass (list any manual rows the user should eyeball)
    - Evidence: test suite summary, screenshots taken
    - Files touched (added/changed/deleted)
