@@ -61,6 +61,13 @@ Rules: controllers thin (validate → call service → return); services hold wo
 - Test files: `<name>.test.ts` next to the source (lib/config) or `<name>.spec.ts` (api modules).
 - Booleans read as predicates: `isMinor`, `hasConsent`, `canEdit`.
 
+## Icons — from a library, never hand-drawn
+
+- Icons come from an **installed icon package** — never from agent-invented inline SVG paths. Default: **lucide-react** for React projects (alternatives: heroicons, phosphor, tabler, or Iconify as the aggregator) — ONE choice per project, recorded in STANDARDS.
+- Consistent system: same stroke width everywhere, one size scale (16/20/24), icons aligned to the text they accompany.
+- Decorative icons: `aria-hidden="true"`. An icon that IS the control must have an accessible name (text or `sr-only`).
+- Never mix icon families on one surface; never approximate a known brand/known icon with custom SVG paths.
+
 ## Quality toolchain (install at scaffold, wire into commits AND builds)
 
 Dependencies (root dev): `eslint`, `typescript-eslint`, `eslint-config-prettier`, `eslint-plugin-react-hooks`, `globals`, `prettier`, `jscpd`, `husky`, `lint-staged`.

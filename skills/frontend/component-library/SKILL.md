@@ -18,6 +18,12 @@ The system already has a button. If you catch yourself hand-rolling a button, in
 - **shadcn/ui registry** (default): `npx shadcn@latest add <component>` or the shadcn MCP (`browse`/`search`/`install`) — components are copied INTO the project, themed by the `design-tokens` semantic set, and owned by the project.
 - **Primitives underneath:** Base UI (WCAG 2.2-compliant component behavior, actively maintained) or Radix. If shadcn isn't in the stack, build thin wrappers over these primitives — never over raw `<div>`s.
 
+## Icons — library only, never hand-drawn
+
+- Every icon comes from the project's installed icon package (default **lucide-react**; one family per project per STANDARDS). **Never invent inline SVG paths** — agent-drawn icons look off-brand, lack consistency, and drift.
+- System: single stroke width, sizes 16/20/24 from the token scale, `aria-hidden` for decorative, accessible name when the icon is the whole control.
+- If a needed icon doesn't exist in the library: choose the closest existing one — do not draw it.
+
 ## Conventions inside the project's components
 
 - **Variants/sizes via one mechanism** (CVA or equivalent): `variant` (primary/secondary/ghost/destructive), `size` (sm/md/lg), consumed as props — no one-off className soup at call sites.

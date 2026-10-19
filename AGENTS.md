@@ -48,6 +48,7 @@ If a named skill is not installed, continue with the process described in this f
 5. **Tests pin behavior.** No refactor or cleanup without a passing test that covers the behavior being touched (`CONTINUE TO` criteria). Old behavior must keep working.
 6. **Simple senior code.** Public logic lives in one shared module, not copy-pasted. Dead code is deleted, not commented out. No speculative abstractions (YAGNI). Match the file you are editing.
 7. **Files are the state.** Progress lives in the document layout below, not in chat memory. Update the file, then report. Any agent (or a fresh session) must be able to continue from the files alone.
+8. **Professional UI primitives only.** Icons come from the project's installed icon library (e.g. lucide-react) — never hand-drawn or AI-invented inline SVG paths. UI controls come from the project's component system. One icon family per project, consistent size/stroke.
 
 ## EARS — plain-English acceptance criteria format
 
