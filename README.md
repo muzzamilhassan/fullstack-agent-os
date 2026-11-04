@@ -21,7 +21,7 @@ flowchart LR
 
 | Piece | Count | What it gives the agent |
 |---|---|---|
-| Skills | 41 | research, specs (EARS), TDD, debugging, code review, QA generator, accessibility, RTL/Arabic, CI/CD, database design, scaling… |
+| Skills | 55 | research, specs (EARS), TDD, debugging, code review, QA generator, accessibility, RTL/Arabic, CI/CD, database design, scaling… |
 | Role agents | 7 | researcher, product manager, architect, implementer, QA engineer, code reviewer, design critic |
 | Templates | 9 | research report, PRD, feature spec, QA file, deploy guide, ADR, glossary, phase report, feature report |
 | Pipelines | 2 | `/new-project` (8 gated phases) · `/build-feature` (the inner loop) + `/scale`-style path for existing code |
@@ -47,7 +47,7 @@ git init
 & "C:\path\to\fullstack-agent-os\install\install.ps1"     # Windows
 bash /path/to/fullstack-agent-os/install/install.sh       # macOS / Linux
 ```
-This copies 41 skills into `.claude/skills/` **and** `.agents/skills/`, 7 role agents into `.claude/agents/`, and writes `AGENTS.md` — the universal instructions every agent reads.
+This copies 55 skills into `.claude/skills/` **and** `.agents/skills/`, 7 role agents into `.claude/agents/`, and writes `AGENTS.md` — the universal instructions every agent reads.
 
 ### Step 3 — Open your agent and give it ONE line
 Open Claude Code / Codex / Cursor / Antigravity in this folder and say:
@@ -125,13 +125,13 @@ Hooks and MCP are **not** auto-installed (they differ per tool) — per-tool rec
 | Area | Skills |
 |---|---|
 | Pipeline | new-project · build-feature · converge-check |
-| Lifecycle | grill-me · to-spec · to-prd · to-tickets · research · writing-plans · executing-plans · using-git-worktrees · legacy-onboard · debt-inventory · refactor-slice |
-| Quality | qa-file-generator · qa-run · tdd · systematic-debugging · verification-before-completion · code-review · testing-advanced |
+| Lifecycle | grill-me · to-spec · to-prd · to-tickets · research · writing-plans · executing-plans · using-git-worktrees · legacy-onboard · debt-inventory · refactor-slice · brainstorming · implement-spec · wayfinder · handoff · triage · finishing-a-development-branch · subagent-driven-development · dispatching-parallel-agents |
+| Quality | qa-file-generator · qa-run · tdd · systematic-debugging · verification-before-completion · code-review · testing-advanced · improve-codebase-architecture |
 | Backend | database-design · auth-product · cicd-platforms · deploy-planner · scale-playbook |
 | Frontend | premium-frontend + 12 sub-skills (design tokens, typography, accessibility, RTL/Arabic, visual-review-loop…) |
-| Meta | spec-traceability · standards-discover · skill-creator |
+| Meta | spec-traceability · standards-discover · design-review-loop · drift-report · writing-skills · writing-for-agents · retro |
 
-Adopted skills are adapted from MIT-licensed repos and credited in each `SKILL.md` (obra/superpowers, mattpocock/skills, addyosmani/agent-skills, anthropics/skills).
+Adopted skills are adapted from open-source repos and credited in each `SKILL.md` (obra/superpowers, mattpocock/skills, google/elephant-goldfish-model — Apache-2.0, addyosmani/agent-skills, anthropics/skills).
 
 ---
 
